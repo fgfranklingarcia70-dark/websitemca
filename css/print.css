@@ -1,0 +1,16 @@
+/* Impresión del calendario: una página por mes */
+.print-only{display:none}
+@media print{@page{size:A4;margin:18mm}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{display:block;background:#fff;color:#14182b;font-size:12pt}
+aside,.head,.grid,.tabs,#toast,dialog,.alert,.sec,.stats{display:none!important}
+main{padding:0;max-width:none}.view{animation:none}.print-only{display:block}
+.pg{break-after:page;page-break-after:always;min-height:250mm;display:flex;flex-direction:column;background:#fff}.pg:last-child{break-after:auto;page-break-after:auto}
+.pg header{display:flex;gap:14pt;align-items:center;padding-bottom:14pt;border-bottom:1.5pt solid #233776}.pg header img{width:60pt;height:60pt}
+.pg header b{display:block;font:500 20pt Newsreader,Georgia,serif;color:#233776}.pg header span{color:#69708a;font-size:11pt}
+.pg h2{font:500 52pt/1.1 Newsreader,Georgia,serif;color:#233776;margin:30pt 0 26pt}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:28pt}.cols2 h3{font:500 24pt Newsreader,Georgia,serif;margin:0}
+.cols2 .gr{color:#233776;font-weight:600;margin:2pt 0 10pt;padding-bottom:8pt;border-bottom:.75pt solid #d5d9e4}
+.cols2 ol{margin:0;padding-left:20pt}.cols2 li{font-size:14pt;padding:3.5pt 0;break-inside:avoid}.cols2 li::marker{color:#69708a;font-size:11pt}
+.cols2 li i{font-style:normal;color:#233776;font-size:10.5pt;font-weight:600;margin-left:5pt}
+.pg footer{margin-top:auto;padding-top:12pt;border-top:.75pt solid #d5d9e4;color:#69708a;font-size:10.5pt}}

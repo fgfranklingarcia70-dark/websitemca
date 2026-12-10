@@ -9,7 +9,7 @@
  * Las claves de administradores se guardan como hash en la pestaña Accesos.
  */
 const COLS = {
-  m:    ['id', 'n', 'tipo', 'est', 'pais', 'g', 'lider', 'tel'],
+  m:    ['id', 'n', 'tipo', 'est', 'pais', 'g', 'lider', 'tel', 'sexo'],
   off:  ['id', 'f', 't', 'c', 'nota'],
   dir:  ['id', 'cargo', 'n', 'tel', 'per'],
   act:  ['id', 'f', 'tit', 'asist', 'apu', 'acu'],
@@ -33,6 +33,8 @@ function sheet(t) {
     s.getRange(1, 1, 1, h.length).setValues([h]).setFontWeight('bold');
     s.setFrozenRows(1);
     if (t === 'acc') s.getRange(1, 4, s.getMaxRows(), 1).setNumberFormat('@');
+  } else if (COLS[t] && s.getLastColumn() < COLS[t].length) { // migra hojas creadas con versiones anteriores
+    s.getRange(1, 1, 1, COLS[t].length).setValues([COLS[t]]).setFontWeight('bold');
   }
   return s;
 }

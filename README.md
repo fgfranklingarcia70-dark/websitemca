@@ -32,13 +32,21 @@ Sube el contenido de esta carpeta a un repositorio (con `.nojekyll`) y activa Se
 
 Ajustes no hace falta: está en el menú Asistencia. Registra reuniones **generales** (diáconos y colaboradores activos que están en el país) y de **directiva** (integrantes de la lista de Directiva). El porcentaje de cada persona cuenta solo las reuniones en las que se la esperaba, así que quien entra después no queda penalizado.
 
+## Novedades de esta versión
+
+- Esqueletos de carga, confirmaciones propias y ventanas centradas.
+- Diáconos: filtros por grupo, tipo, estado, ubicación y sexo; el campo **Sexo** (Masculino o Femenino) se llena en la tabla con un toque o al editar. La hoja `Diaconos` agrega la columna `sexo` sola al primer uso del script nuevo.
+- Ofrenda: gráfica con valores al pasar el cursor, comparación con el año anterior y frente al mes previo.
+- Calendario: botón **Imprimir** (una página por mes, A4).
+- Compartir: imagen del mes y mensaje de WhatsApp listo para copiar, con los equipos y sus líderes.
+
 ## Estructura (MVC)
 
 | Capa | Carpeta | Contenido |
 |---|---|---|
 | Modelo | `js/models/` | `seed`, `schedule` (rotación y líderes), `schema`, `store` (estado, roles, sincronización), `asistencia` (porcentajes) |
-| Vista | `js/views/` | `components`, `pages`, `asistencia`, `access` (login, solo lectura, accesos), `image` |
-| Controlador | `js/controllers/` | `actions`, `roles`, `app` |
+| Vista | `js/views/` | `components`, `pages`, `diaconos`, `ofrenda`, `calendario`, `asistencia`, `access` (login, solo lectura, accesos), `image` |
+| Controlador | `js/controllers/` | `actions`, `roles`, `extras`, `app` |
 | Estilos y marca | `css/`, `assets/`, `DESIGN.md`, `PRODUCT.md` | Sistema de diseño y logo |
 | Backend | `apps-script/Code.gs` | API con roles sobre el Sheet |
 
